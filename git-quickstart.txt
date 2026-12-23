@@ -1,0 +1,1 @@
+"Git quick start" and three short lines explaining git status, git add, and git commit in your own words. Explain that git add stages selected changes and git commit records staged changes
